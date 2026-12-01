@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/nesquena/hermes-webui/releases/462664833",
-  "assets_url": "https://api.github.com/repos/nesquena/hermes-webui/releases/462664833/assets",
-  "upload_url": "https://uploads.github.com/repos/nesquena/hermes-webui/releases/462664833/assets{?name,label}",
-  "html_url": "https://github.com/nesquena/hermes-webui/releases/tag/v0.52.753",
-  "id": 462664833,
+  "url": "https://api.github.com/repos/nesquena/hermes-webui/releases/464506349",
+  "assets_url": "https://api.github.com/repos/nesquena/hermes-webui/releases/464506349/assets",
+  "upload_url": "https://uploads.github.com/repos/nesquena/hermes-webui/releases/464506349/assets{?name,label}",
+  "html_url": "https://github.com/nesquena/hermes-webui/releases/tag/v0.52.757",
+  "id": 464506349,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR1LuPM4bk7SB",
-  "tag_name": "v0.52.753",
+  "node_id": "RE_kwDOR1LuPM4br83t",
+  "tag_name": "v0.52.757",
   "target_commitish": "master",
-  "name": "v0.52.753",
+  "name": "v0.52.757",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-29T21:02:31Z",
-  "updated_at": "2026-11-29T21:02:57Z",
-  "published_at": "2026-11-29T21:02:57Z",
+  "created_at": "2026-12-01T09:02:18Z",
+  "updated_at": "2026-12-01T09:02:40Z",
+  "published_at": "2026-12-01T09:02:40Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/nesquena/hermes-webui/tarball/v0.52.753",
-  "zipball_url": "https://api.github.com/repos/nesquena/hermes-webui/zipball/v0.52.753",
-  "body": "## What's Changed\n* docs(changelog): stamp v0.52.732 by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9311\n* Release exp-v0.52.742: Saving a default model from a pinned model group no longer breaks every later chat (#9304, fixes #9300) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9312\n* fix: keep model pins out of the saved default provider by @zhangkom in https://github.com/nesquena/hermes-webui/pull/9304\n* Release exp-v0.52.743: send: keep a switched-away start on its issuing chat (#9284) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9319\n* fix(send): keep a pending turn on the chat that issued it when you switch chats mid-send by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9284\n* Release exp-v0.52.744: skills: scope external skill roots to the request profile (#7842) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9325\n* fix(skills): scope external skill roots to the request profile by @Notaloop763 in https://github.com/nesquena/hermes-webui/pull/7842\n* Release exp-v0.52.745: ui: dialogs act on the conversation they were opened for (#9316) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9326\n* fix(ui): keep dialog actions on the conversation they were opened for (#9315) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9316\n* Release exp-v0.52.746: keep declared colon providers when saving the default model (#9324) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9343\n* fix(config): keep a declared colon provider (alias spelling, name alias or switched off) when saving the default model (#9323) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9324\n* Release exp-v0.52.747: keep parse-error details of profile config out of DEBUG logs (#9327) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9346\n* fix(profiles): stop a malformed config from leaking its line into the DEBUG record by @webtecnica in https://github.com/nesquena/hermes-webui/pull/9327\n* Release exp-v0.52.748: keep each saved tool card paired with its own result (#6061) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9347\n* fix(streaming): ensure memory/internal tool calls always emit in transparent stream (#4666) by @webtecnica in https://github.com/nesquena/hermes-webui/pull/6061\n* Release exp-v0.52.749: test-only: virtual-clock slow-endpoint test and Agent-dependency skip guard (#9331) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9352\n* test: decide the slow healthy endpoint test on a virtual clock by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9331\n* test(#8517): skip the real-Agent memory test when the Agent's dependencies are missing by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9340\n* Release exp-v0.52.750: fallback redaction patterns run in linear time (#9339) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9353\n* fix(redact): keep two fallback redaction patterns linear on long input by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9339\n* Release exp-v0.52.751: native gateway transport: a missing socket ends the turn and Stop reaches every phase (#9227) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9354\n* fix(gateway): a missing transport socket must not reconnect forever (#8905) by @chhxbchhxb in https://github.com/nesquena/hermes-webui/pull/9227\n* Release exp-v0.52.752: live-profile enumeration (#8897) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9357\n* fix(profiles): only enumerate live profile homes by @chhxbchhxb in https://github.com/nesquena/hermes-webui/pull/8897\n* Release exp-v0.52.753: run-journal after_seq offset index (#8991) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9371\n* perf(run-journal): seek to after_seq via bounded offset index by @CharlesMcquade in https://github.com/nesquena/hermes-webui/pull/8991\n\n## New Contributors\n* @zhangkom made their first contribution in https://github.com/nesquena/hermes-webui/pull/9304\n* @Notaloop763 made their first contribution in https://github.com/nesquena/hermes-webui/pull/7842\n\n**Full Changelog**: https://github.com/nesquena/hermes-webui/compare/v0.52.741...v0.52.753",
-  "mentions_count": 6
+  "tarball_url": "https://api.github.com/repos/nesquena/hermes-webui/tarball/v0.52.757",
+  "zipball_url": "https://api.github.com/repos/nesquena/hermes-webui/zipball/v0.52.757",
+  "body": "## What's Changed\n* Release exp-v0.52.754: clipboard: skip image items whose blob never materialized (#9194) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9376\n* fix(clipboard): skip image items whose blob never materialized by @chhxbchhxb in https://github.com/nesquena/hermes-webui/pull/9194\n* Release exp-v0.52.755: inline-edit selection stays visible on the user bubble (#8625) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9379\n* fix(css): keep inline-edit selection visible on the user bubble by @solarmaster961 in https://github.com/nesquena/hermes-webui/pull/8625\n* Release exp-v0.52.756: glibc malloc arena cap at startup (#9359) + probe-dedup test under the fake clock (#9360) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9381\n* fix(server): cap glibc malloc arenas at startup (part of #9052) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9359\n* test(7481): run the probe-dedup tests inline under the fake clock by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9360\n* docs(changelog): stamp v0.52.735 by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9385\n* Release exp-v0.52.757: test-only: deterministic dialog-binding browser waits; managed-startup skip only for a declared Agent dependency (#9384) (#9383) by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9392\n* test: make the dialog-binding browser waits deterministic by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9383\n* tests: skip the managed-startup test only when the Agent itself needs a missing package by @nesquena-hermes in https://github.com/nesquena/hermes-webui/pull/9384\n\n\n**Full Changelog**: https://github.com/nesquena/hermes-webui/compare/v0.52.753...v0.52.757",
+  "mentions_count": 3
 }
