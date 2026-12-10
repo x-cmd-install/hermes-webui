@@ -14,12 +14,12 @@ x install hermes-webui
 
 ## Code insight
 
-Total: **827,511** lines of code across **2230** files in the top 5 languages.
+Total: **828,218** lines of code across **2232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 712,848 | 46,070 | 113,209 | 2188 |
-| JavaScript | 101,274 | 14,248 | 2,980 | 28 |
+| Python | 713,523 | 46,083 | 113,275 | 2190 |
+| JavaScript | 101,306 | 14,273 | 2,980 | 28 |
 | Css | 6,694 | 1,077 | 172 | 2 |
 | Html | 3,422 | 53 | 46 | 6 |
 | Sh | 1,426 | 279 | 143 | 6 |
@@ -32,27 +32,27 @@ Total: **827,511** lines of code across **2230** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `exp-v0.52.795` (2026-12-08)
-- **Last commit**: 2026-12-09
+- **Latest**: `exp-v0.52.798` (2026-12-09)
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 19,776 · **Forks**: 2,894 · **Open issues**: 2,431 · **Contributors**: 436
+- **Stars**: 19,793 · **Forks**: 2,897 · **Open issues**: 2,437 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 1966 · **Merged PRs**: 3843 · **Open PRs**: 687 · **Closed issues**: 1953 · **Open issues**: 478 · **Commits**: 13896
+- **Releases**: 1970 · **Merged PRs**: 3851 · **Open PRs**: 693 · **Closed issues**: 1953 · **Open issues**: 484 · **Commits**: 13911
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 100 | 271 | 209 | 41 | 120 | 894 |
-| last60d | 2026-10-10 | 100 | 674 | 355 | 142 | 228 | 3191 |
-| 90d | 2026-09-10 | 100 | 990 | 443 | 230 | 270 | 5207 |
-| last180d | 2026-06-12 | 100 | 2276 | 687 | 811 | 438 | 9041 |
-| 360d | 2025-12-14 | 100 | 3843 | 687 | 1954 | 478 | 12465 |
-| last720d | 2024-12-19 | 100 | 3843 | 687 | 1954 | 478 | 13896 |
+| 30d | 2026-11-10 | 100 | 271 | 212 | 41 | 117 | 911 |
+| last60d | 2026-10-11 | 100 | 678 | 361 | 141 | 230 | 3208 |
+| 90d | 2026-09-11 | 100 | 989 | 446 | 228 | 274 | 5224 |
+| last180d | 2026-06-13 | 100 | 2242 | 693 | 798 | 443 | 9058 |
+| 360d | 2025-12-15 | 100 | 3851 | 693 | 1953 | 484 | 12482 |
+| last720d | 2024-12-20 | 100 | 3851 | 693 | 1953 | 484 | 13911 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-webui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:28:55Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:11:51Z._
