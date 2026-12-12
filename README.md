@@ -32,27 +32,27 @@ Total: **828,218** lines of code across **2232** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `exp-v0.52.798` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Latest**: `v0.52.796` (2026-12-11)
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 19,808 · **Forks**: 2,898 · **Open issues**: 2,439 · **Contributors**: 438
+- **Stars**: 19,818 · **Forks**: 2,899 · **Open issues**: 2,439 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 1970 · **Merged PRs**: 3851 · **Open PRs**: 687 · **Closed issues**: 1953 · **Open issues**: 486 · **Commits**: 13911
+- **Releases**: 1971 · **Merged PRs**: 3852 · **Open PRs**: 688 · **Closed issues**: 1954 · **Open issues**: 485 · **Commits**: 13912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 100 | 249 | 215 | 36 | 116 | 912 |
-| last60d | 2026-10-12 | 100 | 668 | 363 | 140 | 231 | 3209 |
-| 90d | 2026-09-12 | 100 | 984 | 448 | 221 | 276 | 5225 |
-| last180d | 2026-06-14 | 100 | 2217 | 686 | 787 | 445 | 9059 |
-| 360d | 2025-12-16 | 100 | 3851 | 687 | 1953 | 486 | 12483 |
-| last720d | 2024-12-21 | 100 | 3851 | 687 | 1953 | 486 | 13911 |
+| 30d | 2026-11-12 | 100 | 244 | 215 | 35 | 111 | 914 |
+| last60d | 2026-10-13 | 100 | 652 | 361 | 137 | 227 | 3211 |
+| 90d | 2026-09-13 | 100 | 980 | 445 | 221 | 275 | 5227 |
+| last180d | 2026-06-15 | 100 | 2188 | 687 | 777 | 444 | 9061 |
+| 360d | 2025-12-17 | 100 | 3852 | 688 | 1954 | 485 | 12485 |
+| last720d | 2024-12-22 | 100 | 3852 | 688 | 1954 | 485 | 13912 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-webui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:02:53Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:35:30Z._
