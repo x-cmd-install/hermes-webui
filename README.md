@@ -37,22 +37,22 @@ Total: **830,588** lines of code across **2239** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,862 · **Forks**: 2,901 · **Open issues**: 2,445 · **Contributors**: 438
+- **Stars**: 19,867 · **Forks**: 2,903 · **Open issues**: 2,447 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 1975 · **Merged PRs**: 3862 · **Open PRs**: 701 · **Closed issues**: 1957 · **Open issues**: 488 · **Commits**: 13941
+- **Releases**: 1975 · **Merged PRs**: 3862 · **Open PRs**: 705 · **Closed issues**: 1957 · **Open issues**: 490 · **Commits**: 13941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 100 | 198 | 219 | 25 | 89 | 569 |
-| last60d | 2026-10-18 | 100 | 578 | 342 | 130 | 223 | 2604 |
-| 90d | 2026-09-18 | 100 | 953 | 455 | 210 | 271 | 5027 |
-| last180d | 2026-06-20 | 100 | 2080 | 698 | 722 | 445 | 8600 |
-| 360d | 2025-12-22 | 100 | 3862 | 701 | 1957 | 488 | 12526 |
-| last720d | 2024-12-27 | 100 | 3862 | 701 | 1957 | 488 | 13941 |
+| 30d | 2026-11-18 | 100 | 186 | 214 | 24 | 89 | 570 |
+| last60d | 2026-10-19 | 100 | 559 | 334 | 129 | 225 | 2605 |
+| 90d | 2026-09-19 | 100 | 946 | 457 | 209 | 272 | 5028 |
+| last180d | 2026-06-21 | 100 | 2053 | 702 | 707 | 447 | 8601 |
+| 360d | 2025-12-23 | 100 | 3862 | 705 | 1957 | 490 | 12527 |
+| last720d | 2024-12-28 | 100 | 3862 | 705 | 1957 | 490 | 13941 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-webui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:54:13Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:24:40Z._
