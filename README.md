@@ -37,22 +37,22 @@ Total: **830,889** lines of code across **2241** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,924 · **Forks**: 2,900 · **Open issues**: 2,470 · **Contributors**: 438
+- **Stars**: 19,935 · **Forks**: 2,901 · **Open issues**: 2,472 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 1978 · **Merged PRs**: 3870 · **Open PRs**: 724 · **Closed issues**: 1959 · **Open issues**: 511 · **Commits**: 13973
+- **Releases**: 1978 · **Merged PRs**: 3870 · **Open PRs**: 722 · **Closed issues**: 1959 · **Open issues**: 513 · **Commits**: 13973
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 53 | 87 | 161 | 11 | 68 | 223 |
-| last60d | 2026-10-29 | 100 | 468 | 320 | 109 | 224 | 1509 |
-| 90d | 2026-09-29 | 100 | 823 | 431 | 183 | 281 | 4244 |
-| last180d | 2026-07-01 | 100 | 1717 | 715 | 537 | 463 | 6878 |
-| 360d | 2026-01-02 | 100 | 3870 | 724 | 1959 | 511 | 12571 |
-| last720d | 2025-01-07 | 100 | 3870 | 724 | 1959 | 511 | 13973 |
+| 30d | 2026-11-29 | 48 | 84 | 126 | 10 | 67 | 224 |
+| last60d | 2026-10-30 | 100 | 446 | 314 | 105 | 222 | 1510 |
+| 90d | 2026-09-30 | 100 | 817 | 428 | 181 | 281 | 4245 |
+| last180d | 2026-07-02 | 100 | 1692 | 709 | 525 | 465 | 6879 |
+| 360d | 2026-01-03 | 100 | 3870 | 722 | 1959 | 513 | 12572 |
+| last720d | 2025-01-08 | 100 | 3870 | 722 | 1959 | 513 | 13973 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-webui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:42:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:57:50Z._
