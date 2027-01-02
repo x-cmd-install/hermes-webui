@@ -37,22 +37,22 @@ Total: **832,100** lines of code across **2246** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,947 · **Forks**: 2,905 · **Open issues**: 2,475 · **Contributors**: 439
+- **Stars**: 19,949 · **Forks**: 2,906 · **Open issues**: 2,476 · **Contributors**: 439
 
 ## Totals (cumulative)
 
-- **Releases**: 1982 · **Merged PRs**: 3877 · **Open PRs**: 684 · **Closed issues**: 1961 · **Open issues**: 514 · **Commits**: 13991
+- **Releases**: 1982 · **Merged PRs**: 3877 · **Open PRs**: 686 · **Closed issues**: 1961 · **Open issues**: 515 · **Commits**: 13991
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 50 | 79 | 109 | 8 | 61 | 245 |
-| last60d | 2026-11-02 | 100 | 402 | 266 | 90 | 205 | 1531 |
-| 90d | 2026-10-03 | 100 | 782 | 389 | 174 | 278 | 4266 |
-| last180d | 2026-07-05 | 100 | 1600 | 670 | 487 | 464 | 6900 |
-| 360d | 2026-01-06 | 100 | 3877 | 684 | 1961 | 514 | 12593 |
-| last720d | 2025-01-11 | 100 | 3877 | 684 | 1961 | 514 | 13991 |
+| 30d | 2026-12-03 | 43 | 73 | 108 | 8 | 57 | 246 |
+| last60d | 2026-11-03 | 100 | 380 | 265 | 84 | 197 | 1532 |
+| 90d | 2026-10-04 | 100 | 782 | 391 | 173 | 278 | 4267 |
+| last180d | 2026-07-06 | 100 | 1565 | 665 | 475 | 464 | 6901 |
+| 360d | 2026-01-07 | 100 | 3877 | 686 | 1961 | 515 | 12594 |
+| last720d | 2025-01-12 | 100 | 3877 | 686 | 1961 | 515 | 13991 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for hermes-webui lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:19Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:38:18Z._
