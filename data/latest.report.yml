@@ -7,7 +7,7 @@ about:
   latestVersion: "exp-v0.52.808"
   latestRelease: "v0.52.797"
   latestPrerelease: "exp-v0.52.808"
-  collectedAt: 2027-01-01T07:58:18Z
+  collectedAt: 2027-01-02T07:36:32Z
 timeline:
   created: 2026-03-30
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-13
   lastPrerelease: 2026-12-31
 popularity:
-  star: 19947
+  star: 19949
   watcher: 66
-  fork: 2905
+  fork: 2906
   release: 1982
   contributor: 439
-  pullRequest: 7257
-  issue: 2475
+  pullRequest: 7259
+  issue: 2476
 language:
   Python: 37410690
   JavaScript: 6271181
@@ -34,63 +34,63 @@ language:
 totalBytes: 44676012
 recent:
   last30d:
-    since: 2026-12-02
-    release: 50
-    mergedPR: 79
-    openPR: 109
+    since: 2026-12-03
+    release: 43
+    mergedPR: 73
+    openPR: 108
     closedIssue: 8
-    openIssue: 61
-    commit: 245
+    openIssue: 57
+    commit: 246
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 100
-    mergedPR: 402
-    openPR: 266
-    closedIssue: 90
-    openIssue: 205
-    commit: 1531
+    mergedPR: 380
+    openPR: 265
+    closedIssue: 84
+    openIssue: 197
+    commit: 1532
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 100
     mergedPR: 782
-    openPR: 389
-    closedIssue: 174
+    openPR: 391
+    closedIssue: 173
     openIssue: 278
-    commit: 4266
+    commit: 4267
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 1600
-    openPR: 670
-    closedIssue: 487
+    mergedPR: 1565
+    openPR: 665
+    closedIssue: 475
     openIssue: 464
-    commit: 6900
+    commit: 6901
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 3877
-    openPR: 684
+    openPR: 686
     closedIssue: 1961
-    openIssue: 514
-    commit: 12593
+    openIssue: 515
+    commit: 12594
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 3877
-    openPR: 684
+    openPR: 686
     closedIssue: 1961
-    openIssue: 514
+    openIssue: 515
     commit: 13991
 total:
   release: 1982
   mergedPR: 3877
-  openPR: 684
+  openPR: 686
   closedIssue: 1961
-  openIssue: 514
+  openIssue: 515
   commit: 13991
 ---
 path: /home/runner/.x-repo/github.com/nesquena/hermes-webui
-collectedAt: 2027-01-01T07:59:15Z
+collectedAt: 2027-01-02T07:37:45Z
 loc:
   Python:
     code: 717367
